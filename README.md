@@ -5,7 +5,7 @@ Copyright (C) 2025 All rights reserved.
  
 Code follows partly Vulkan tutorial [https://vulkan-tutorial.com/](https://vulkan-tutorial.com/) made by Alexander Overvoorde. Tutorial code is published in GitHub [https://github.com/Overv/VulkanTutorial](https://github.com/Overv/VulkanTutorial) with license CC0 1.0 Universal. Big thanks to Alexander Overvoorde for that excellent tutorial!
 
-To avoid license violations, I haven't published original project files, but main code without comments you can find [here](code/main_edited.cpp)
+To avoid license violations, I haven't published original project files, but part of the main code without comments you can find [here](code/main_edited.cpp)
 
 ## Images
 
