@@ -7,8 +7,6 @@ Code follows partly Vulkan tutorial [https://vulkan-tutorial.com/](https://vulka
 
 To avoid license violations, I haven't published original project files.
 
----
-
 ## Images
 
 ### Forest scene
@@ -20,7 +18,6 @@ To avoid license violations, I haven't published original project files.
 ### Fox model with 2k texture and Blinn-Phong lighting
 ![A fox model with 2k texture. Blinn-Phong lighting.](images/vulkan_fox.jpg "A fox model with 2k texture. Blinn-Phong lighting.")
 
----
 
 ## Scene parser
 
@@ -70,4 +67,3 @@ object {
 	model cube
 }
 ```
----
