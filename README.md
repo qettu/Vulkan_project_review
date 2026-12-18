@@ -6,7 +6,9 @@ Copyright (C) 2025 All rights reserved.
 Code follows partly Vulkan tutorial [https://vulkan-tutorial.com/](https://vulkan-tutorial.com/) made by Alexander Overvoorde. Tutorial code is published in GitHub [https://github.com/Overv/VulkanTutorial](https://github.com/Overv/VulkanTutorial) with license CC0 1.0 Universal. Big thanks to Alexander Overvoorde for that excellent tutorial!
 
 To avoid license violations, I haven't published original project files.
+
 ---
+
 ## Images
 
 ### Forest scene
@@ -17,11 +19,13 @@ To avoid license violations, I haven't published original project files.
 
 ### Fox model with 2k texture and Blinn-Phong lighting
 ![A fox model with 2k texture. Blinn-Phong lighting.](images/vulkan_fox.jpg "A fox model with 2k texture. Blinn-Phong lighting.")
+
 ---
+
 ## Scene parser
 
 Program reads models from gltf-files and textures are saved in pre-mipmapped ktx-textured in different layers. Level parser checks which models should be loaded for current scene and applies correct texture layers. Texture layer index, model parameters and model path are given in level file.
----
+
 Simple .lvl file example:
 
 ```
